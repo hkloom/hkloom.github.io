@@ -36,6 +36,31 @@ body {
     color: black;
 }
 
+.lesson-list {
+    padding-left: 1.6em;
+    line-height: 1.5;
+}
+
+.lesson-list li {
+    padding: 0.75em 0.25em;
+    border-bottom: 1px solid #dedad5;
+}
+
+.lesson-list a {
+    color: #184e69;
+    font-weight: bold;
+    text-underline-offset: 0.2em;
+}
+
+.lesson-list a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.lesson-list p {
+    margin: 0.25em 0 0;
+}
+
 .video{
     border-radius: 3px;
     margin: 3px;
@@ -104,4 +129,3 @@ body {
     display: table;
     clear: both;
   }
-  
